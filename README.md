@@ -164,7 +164,7 @@ python app/recognize.py
 ---
 
 # Output
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/da7b123e-6618-47ea-b630-402c7b1b1392" />
+<img width="800" height="632" alt="image" src="https://github.com/user-attachments/assets/444cff54-a71d-4167-886b-3c7a5c21090c" />
 
 The system displays:
 
