@@ -176,7 +176,7 @@ The system displays:
 Example:
 
 ```bash
-Akhila | Female | 96.4%
+Nandini | Female | 75.9%
 ```
 
 Attendance is saved automatically in:
