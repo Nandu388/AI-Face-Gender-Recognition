@@ -163,9 +163,6 @@ python app/recognize.py
 
 ---
 
-# Output
-<img width="800" height="632" alt="image" src="https://github.com/user-attachments/assets/444cff54-a71d-4167-886b-3c7a5c21090c" />
-
 The system displays:
 
 * Name
